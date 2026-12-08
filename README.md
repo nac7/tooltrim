@@ -1,6 +1,6 @@
 # tooltrim
 
-[![Paper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21865435.svg)](https://doi.org/10.5281/zenodo.21865435)
+[![Paper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21865434.svg)](https://doi.org/10.5281/zenodo.21865434)
 [![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21865216.svg)](https://doi.org/10.5281/zenodo.21865216)
 
 <!-- mcp-name: io.github.nac7/tooltrim -->
