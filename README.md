@@ -385,8 +385,8 @@ open**: if anything goes wrong it forwards the original request untouched, so it
 never breaks a production call.
 
 **Online, it also keeps you under provider rate limits.** Against a live hosted
-model (Groq free tier, 6,000-tokens-per-request cap), **45% of raw tool outputs
-are rejected (HTTP 413) but 100% of tooltrim-compressed calls fit** — a 14,415-token
+model (Groq free tier, 6,000-tokens-per-request cap), **55% of raw tool-output
+calls (34/62) are rejected (HTTP 413) but 100% of tooltrim-compressed calls fit** — a 14,415-token
 result is compressed to 26 tokens in flight and the call succeeds. See
 [`benchmarks/ONLINE_GROQ.md`](benchmarks/ONLINE_GROQ.md).
 
